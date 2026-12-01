@@ -6,8 +6,3 @@
 > 1. Next, select your timezone and click **OK**.
 > 1. Wait for the Command Prompt console to automatically close.
 
->[!alert] On the following page, login to Kortext to access the course materials.
-
-### Select **Next** to continue
-
-===
